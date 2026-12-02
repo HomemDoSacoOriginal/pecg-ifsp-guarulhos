@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Coordenadoria de Ações Internacionais do IFSP Campus Guarulhos: atividades, parcerias, documentos e guia de permanência para estudantes estrangeiros e PEC-G.">
+  <title>Relações Internacionais - IFSP Guarulhos</title>
+  <link rel="icon" href="img/LogoIF.png">
+
+  <!-- Folhas de estilo originais do site do professor + extensão do módulo PEC-G -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/campi e caras.css">
+  <link rel="stylesheet" href="css/integrantes.css">
+  <link rel="stylesheet" href="css/componentes.css">
+  <link rel="stylesheet" href="css/estrangeiros.css">
+
+  <script src="js/modal-comissao.js" defer></script>
+  <script src="js/site-nav.js" defer></script>
+</head>
+
+<body>
+  <!-- Atalho de teclado para ir direto ao conteúdo principal -->
+  <a href="#conteudo-principal" class="skip-link visually-hidden">Pular para o conteúdo principal</a>
+
+  <header>
+    <!-- Banner visual dos campi (referência original ahand60/acoes) -->
+    <div class="ifsp-campi-banner">
+      <div class="ifsp-campi-esquerda">
+        <div class="ifsp-campus-foto ifsp-campus-guarulhos">
+          <img
+            src="https://www.guarulhosonline.com.br/wp-content/uploads/2023/08/Instituto-Federal-de-Sao-Paulo-campus-Guarulhos-1024x682.jpg"
+            alt="IFSP Campus Guarulhos"
+            loading="lazy"
+          >
+          <span class="campus-nome">Campus Guarulhos</span>
+        </div>
+      </div>
+
+      <a
+        class="ifsp-logo-central"
+        href="https://www.ifsp.edu.br/index.php/component/content/article/167-arinter/arinter-destaques/3294-english-version-version-en-espanhol"
+        target="_blank"
+        rel="noopener"
+      >
+        <img src="img/LogoIF.png" alt="Instituto Federal de São Paulo — Internacionalização">
+      </a>
+
+      <div class="ifsp-campi-direita">
+        <div class="ifsp-campus-foto ifsp-campus-direito">
+          <img
+            src="https://set.org.br/wp-content/uploads/2020/02/ifsp.jpg"
+            alt="IFSP Campus São Paulo"
+            loading="lazy"
+          >
+        </div>
+        <div class="ifsp-campus-foto ifsp-campus-direito">
+          <img
+            src="https://imagesapt.apontador-assets.com/fit-in/640x480/8ff7657c2b4e453180d8535cf2d4bf65/ifsp.jpg"
+            alt="Campus do Instituto Federal de São Paulo"
+            loading="lazy"
+          >
+        </div>
+        <div class="ifsp-campus-foto ifsp-campus-direito">
+          <img
+            src="https://www.guarulhosonline.com.br/wp-content/uploads/2023/05/ifsp-campus-guarulhos.jpg"
+            alt="Instituto Federal de São Paulo"
+            loading="lazy"
+          >
+        </div>
+      </div>
+    </div>
+
+    <div class="ri-container ri-container--header">
+      <!-- Barra de navegação do portal com a opção de Estudantes Estrangeiros / PEC-G -->
+      <div class="site-header">
+        <div class="header-inner">
+          <a class="site-logo" href="index.html">
+            <span class="site-logo-marca">IFSP-GRU</span>
+            <span>Ações Internacionais</span>
+          </a>
+
+          <nav class="site-nav" aria-label="Principal">
+            <button
+              class="menu-button"
+              type="button"
+              popovertarget="site-menu"
+              popovertargetaction="toggle"
+              aria-controls="site-menu"
+            >
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <path d="M4 6h16M4 12h16M4 18h16" />
+              </svg>
+              <span>Menu</span>
+            </button>
+
+            <ul id="site-menu" class="site-menu" popover="auto">
+              <li><a href="index.html" aria-current="page">Início</a></li>
+              <li><a href="#atividades">Atividades</a></li>
+              <li><a href="#parcerias">Parcerias</a></li>
+              <li><a href="#eventos">Eventos</a></li>
+              <li><a href="#documentos">Documentos</a></li>
+              <li><a href="#depoimentos">Depoimentos</a></li>
+              <li class="nav-dropdown nav-item-destaque">
+                <button
+                  class="dropdown-trigger"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="estrangeiros-menu"
+                  popovertarget="estrangeiros-menu"
+                >
+                  <span>Estudantes Estrangeiros</span>
+                  <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m6 9 6 6 6-6" />
+                  </svg>
+                </button>
+                <ul id="estrangeiros-menu" class="dropdown-list">
+                  <li><a href="documentos/estrangeiros.html">Guia de Permanência (PEC-G)</a></li>
+                  <li><a href="documentos/estrangeiros.html#sistemas-ifsp">Sistemas do Aluno IFSP</a></li>
+                  <li><a href="documentos/estrangeiros.html#documentos-oficiais">Documentação Oficial IFSP</a></li>
+                  <li><a href="documentos/estrangeiros.html#relatos">Relato do Vanesio (Guiné-Bissau)</a></li>
+                  <li><a href="documentos/estrangeiros.html#moradia">Locais de Permanência e Moradia</a></li>
+                  <li><a href="documentos/estrangeiros.html#campus-transporte">Google Maps, Ônibus e Cartões</a></li>
+                  <li><a href="documentos/estrangeiros.html#documentos">Jornada Documental Passo a Passo</a></li>
+                  <li><a href="documentos/estrangeiros.html#faq-contatos">Dúvidas e Contatos IFSP</a></li>
+                </ul>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+
+      <!-- Cabeçalho principal do portal -->
+      <div class="ri-header">
+        <h1 id="conteudo-principal" tabindex="-1">Relações Internacionais</h1>
+        <p class="subtitle">Coordenadoria de Ações Internacionais - IFSP Campus Guarulhos</p>
+        <span class="badge">Atualizado em 2026</span>
+
+        <img class="banner-logo" src="img/LogoIFGru4.png" alt="Instituto Federal — Campus Guarulhos">
+      </div>
+    </div>
+  </header>
+
+  <main class="ri-container ri-container--main">
+    <!-- Três cartões principais: Missão, Contato e Comissão -->
+    <div class="ri-grid">
+      <section class="ri-card" aria-labelledby="titulo-missao">
+        <div class="icon" aria-hidden="true">
+          <svg class="ri-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10" /><circle cx="12" cy="12" r="6" /><circle cx="12" cy="12" r="2" />
+          </svg>
+        </div>
+        <h2 id="titulo-missao">Nossa Missão</h2>
+        <p>Promover a internacionalização do ensino, pesquisa e extensão no IFSP Guarulhos, conectando estudantes, docentes e técnicos administrativos com instituições parceiras ao redor do mundo, fortalecendo a formação acadêmica e o intercâmbio cultural.</p>
+        <p class="ri-citacao">&quot;A internacionalização da educação superior é um meio para melhorar a qualidade da educação e da pesquisa.&quot; — Jane Knight</p>
+      </section>
+
+      <section class="ri-card contato" aria-labelledby="titulo-contato">
+        <div class="icon" aria-hidden="true">
+          <svg class="ri-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" /><polyline points="22,6 12,13 2,6" />
+          </svg>
+        </div>
+        <h2 id="titulo-contato">Contato</h2>
+        <div class="contato-item">
+          <strong aria-hidden="true">
+            <svg class="ri-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" /><polyline points="22,6 12,13 2,6" />
+            </svg>
+          </strong>
+          <a href="mailto:acoesinternacionais@ifsp.edu.br">acoesinternacionais@ifsp.edu.br</a>
+        </div>
+        <div class="contato-item">
+          <strong aria-hidden="true">
+            <svg class="ri-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+          </strong>
+          <span>(13) 99718-8798</span>
+        </div>
+        <div class="contato-item">
+          <strong aria-hidden="true">
+            <svg class="ri-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" /><circle cx="12" cy="7" r="4" />
+            </svg>
+          </strong>
+          <span>Profa. Ms. Elizabete Rubliauskas Giachetti<br><small class="contato-cargo">Representante da Coordenadoria de Ações Internacionais</small></span>
+        </div>
+      </section>
+
+      <section class="ri-card" aria-labelledby="titulo-comissao">
+        <div class="icon" aria-hidden="true">
+          <svg class="ri-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" /><circle cx="9" cy="7" r="4" /><path d="M23 21v-2a4 4 0 0 0-3-3.87" /><path d="M16 3.13a4 4 0 0 1 0 7.75" />
+          </svg>
+        </div>
+        <h2 id="titulo-comissao">Comissão de Ações Internacionais</h2>
+        <p>
+          A Comissão de Relações Internacionais do IFSP Guarulhos coordena e
+          impulsiona as iniciativas de cooperação acadêmica internacional,
+          mobilidade estudantil e docente, parcerias institucionais e projetos
+          de pesquisa conjuntos.
+        </p>
+        <p class="total-integrantes">
+          Comissão composta por <strong>14 integrantes</strong>.
+        </p>
+        <button
+          class="botao-integrantes"
+          type="button"
+          id="abrirComissao"
+          aria-haspopup="dialog"
+          aria-controls="modalComissao"
+        >
+          Ver integrantes
+        </button>
+      </section>
+
+      <!-- Modal com a lista dos integrantes da comissão -->
+      <div
+        class="modal-comissao"
+        id="modalComissao"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="tituloModalComissao"
+        hidden
+      >
+        <div class="modal-conteudo">
+          <button
+            class="fechar-modal"
+            type="button"
+            id="fecharComissao"
+            aria-label="Fechar lista de integrantes"
+          >
+            &times;
+          </button>
+
+          <h2 id="tituloModalComissao">Comissão de Ações Internacionais</h2>
+
+          <p class="descricao-modal">
+            Integrantes da Comissão de Ações Internacionais do IFSP Campus Guarulhos.
+          </p>
+
+          <div class="lista-integrantes">
+            <div class="integrante"><strong>Elizabete Rubliauskas Giachetti</strong>Presidente - SIAPE 2319918</div>
+            <div class="integrante"><strong>Armando Handaya</strong>Membro Docente - SIAPE 2663116</div>
+            <div class="integrante"><strong>Cristiano Alves Pessoa</strong>Membro Docente - SIAPE 1680807</div>
+            <div class="integrante"><strong>Marcelo Kenji Shibuya</strong>Membro Docente - SIAPE 1919690</div>
+            <div class="integrante"><strong>Wilson Carlos Junior</strong>Membro Docente - SIAPE 1914918</div>
+            <div class="integrante"><strong>Breno Doimo</strong>Membro Discente - Gu3028046</div>
+            <div class="integrante"><strong>Maria Eduarda Alves Selvatti</strong>Membro Discente - Gu3046109</div>
+            <div class="integrante"><strong>Sabrina Filizola Teixeira</strong>Membro Discente - Gu3056368</div>
+            <div class="integrante"><strong>Milena Aragon Silva</strong>Membro Discente - Gu305604x</div>
+            <div class="integrante"><strong>Gustavo Santos Araújo</strong>Membro Discente - Gu3055558</div>
+            <div class="integrante"><strong>Matheus Souza Galvão</strong>Membro Discente - Gu3082938</div>
+            <div class="integrante"><strong>Thiago Pinheiro Paravani</strong>Membro Discente - Gu3079678</div>
+            <div class="integrante"><strong>Vanesio Nicandro Té</strong>Membro Discente - Gu3080978</div>
+            <div class="integrante"><strong>Vitor Hume Silva</strong>Membro Discente - Gu3080579</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Banner Missão com mosaico de fotos -->
+    <div class="ri-banner-missao ri-banner-missao--espacado">
+      <div class="ri-mosaico-mini">
+        <div class="fotos-wrapper">
+          <img class="minifoto f1" src="https://live.staticflickr.com/65535/55226225388_38b3ce7a93_q.jpg" alt="Grupo com bandeira da Colômbia" loading="lazy">
+          <img class="minifoto f2" src="https://live.staticflickr.com/65535/55394217476_86a59ab445_q.jpg" alt="Encerramento relatos de experiência" loading="lazy">
+          <img class="minifoto f3" src="https://live.staticflickr.com/65535/55394211551_b3b57d015e_q.jpg" alt="Apresentação de relatos acadêmicos" loading="lazy">
+          <img class="minifoto f4" src="https://live.staticflickr.com/65535/55257126040_b8beb119d6_q.jpg" alt="Visita técnica ao metrô" loading="lazy">
+        </div>
+
+        <div class="texto-missao">
+          <h2>Missão Internacional Brasil-Colômbia 2025</h2>
+          <p>IFSP Guarulhos e Institución Universitaria Pascual Bravo, Medellín. Novembro de 2025 — cooperação acadêmica e cultural que transcende fronteiras.</p>
+        </div>
+
+        <a class="btn-galeria" href="https://www.flickr.com/photos/204466937@N07/albums/" target="_blank" rel="noopener">
+          Álbum completo de fotos e vídeos
+        </a>
+      </div>
+    </div>
+
+    <!-- Módulo integrado para Estudantes Estrangeiros & PEC-G -->
+    <section class="ri-card-full ri-pecg-destaque" id="estrangeiros-pecg" aria-labelledby="titulo-pecg">
+      <h2 id="titulo-pecg">
+        <svg class="ri-svg ri-svg--titulo" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="10" /><path d="M2 12h20" /><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+        </svg>
+        <span>Estudantes Estrangeiros &amp; PEC-G — Locais de Permanência e Relatos</span>
+      </h2>
+      <p>
+        Espaço de acolhimento para estudantes internacionais e participantes do Programa de Estudantes-Convênio de Graduação (PEC-G) no IFSP Campus Guarulhos. Reúne atalhos para os sistemas acadêmicos (SUAP, Moodle, Biblioteca e Wi-Fi), transporte integrado ao Google Maps, jornada documental passo a passo, documentação oficial do IFSP e o relato real do estudante Vanesio Nicandro Té (Guiné-Bissau).
+      </p>
+
+      <div class="ri-badge-row">
+        <span class="ri-pill ri-pill--verde">Protótipo integrado ao portal do IFSP Guarulhos</span>
+        <span class="ri-pill">Relato real: Vanesio Nicandro Té (Guiné-Bissau)</span>
+        <span class="ri-pill">Documentação: Portarias do IFSP e Manual PEC-G (MRE/Itamaraty)</span>
+      </div>
+
+      <p class="ri-links">
+        <a class="ri-button" href="documentos/estrangeiros.html">
+          Abrir Guia Completo do Estudante Estrangeiro
+        </a>
+        <a class="ri-button" href="documentos/estrangeiros.html#sistemas-ifsp">
+          Sistemas (SUAP, Moodle, Wi-Fi e Livros)
+        </a>
+        <a class="ri-button" href="documentos/estrangeiros.html#documentos-oficiais">
+          Documentação Oficial do IFSP
+        </a>
+        <a class="ri-button" href="documentos/estrangeiros.html#campus-transporte">
+          Google Maps e Transporte Público
+        </a>
+        <a class="ri-button" href="documentos/estrangeiros.html?lang=en">
+          English / Español / Français
+        </a>
+      </p>
+    </section>
+
+    <!-- Atividades Realizadas e Em Andamento -->
+    <section class="ri-card-full" id="atividades" aria-labelledby="titulo-atividades">
+      <h2 id="titulo-atividades">Atividades Realizadas e Em Andamento</h2>
+
+      <div class="ri-timeline">
+        <div class="ri-timeline-item">
+          <span class="data">2026</span>
+          <ul class="ri-atividades">
+            <li>
+              <strong>Setembro de 2026</strong>
+              <p><strong>Campus Guarulhos no COBENGE 2026</strong> — Entre 14 e 17 de setembro, o campus esteve representado no Congresso Brasileiro de Educação em Engenharia, realizado na PUC Minas, em Belo Horizonte. Participaram presencialmente os estudantes Breno Cordeiro Doimo e Gustavo Araújo e o professor Dr. Marcelo Kenji Shibuya. Foram apresentados trabalhos sobre a missão internacional com a Pascual Bravo e sobre um simulador solar articulado de baixo custo.</p>
+              <p class="ri-links">
+                <a class="ri-button" href="https://gru.ifsp.edu.br/component/content/article/17-ultimas-noticias/2439-campus-guarulhos-marca-presen%C3%A7a-no-cobenge-2026-em-belo-horizonte.html" target="_blank" rel="noopener">Notícia no IFSP Guarulhos</a>
+                <a class="ri-button" href="documentos/cobenge-2026.html">Detalhes dos trabalhos</a>
+                <a class="ri-button" href="https://abenge.org.br/publicacao/2026/?id=451" target="_blank" rel="noopener">Anais publicado</a>
+                <a class="ri-button" href="https://www.flickr.com/photos/204466937@N07/albums/72177720336734997/with/55630871392" target="_blank" rel="noopener">Fotos no Flickr</a>
+              </p>
+            </li>
+            <li>
+              <strong>Maio de 2026</strong>
+              <p><strong>Relato de experiência com o pessoal da Pascual Bravo na XV Semana da Matemática</strong> — O artigo MISSÃO INTERNACIONAL BRASIL–COLÔMBIA IFSP – CAMPUS GUARULHOS E INSTITUCIÓN UNIVERSITARIA PASCUAL BRAVO “DE MEDELLÍN AO BRASIL CONHECIMENTO QUE TRANSCENDE FRONTEIRAS” foi apresentado na XV Semana da Matemática e essa participação foi registrada em álbum de fotos e vídeos no Flickr.</p>
+              <p class="ri-links">
+                <a class="ri-button" href="https://www.flickr.com/photos/204466937@N07/albums/72177720333559449/" target="_blank" rel="noopener">Fotos e vídeos no Flickr</a>
+                <a class="ri-button" href="https://revista.gru.ifsp.edu.br/semat/article/view/419" target="_blank" rel="noopener">Artigo publicado</a>
+              </p>
+            </li>
+            <li>
+              <strong>2026</strong>
+              <p><strong>Mobilidade Internacional para Argentina</strong> — Estudantes de cursos técnicos integrados ao ensino médio foram selecionados ao programa de mobilidade para a Argentina (via ARINTER Edital N°8/2026 e edital local). Entre os estudantes selecionados tivemos dois estudantes do campus Guarulhos. <strong>Pelo PEC-G</strong> recebemos os seguintes alunos: Vanesio Nicandro Té (Guiné-Bissau) - Engenharia de Computação, Francisco Adão Segunda (Angola) - Análise e Desenvolvimento de Sistemas, Laumene Elizabeth da Fonseca (Angola) - Engenharia de Computação, Kennedy Kangethe Nganga (Quênia) - Análise e Desenvolvimento de Sistemas.</p>
+              <p class="ri-links">
+                <a class="ri-button" href="documentos/estrangeiros.html">Guia de acolhimento PEC-G</a>
+              </p>
+            </li>
+          </ul>
+        </div>
+
+        <div class="ri-timeline-item">
+          <span class="data">2025</span>
+          <ul class="ri-atividades">
+            <li>
+              <strong>Novembro de 2025</strong>
+              <p><strong>Missão Internacional Brasil–Colômbia</strong> — A delegação da Institución Universitaria Pascual Bravo, de Medellín, participou de atividades no IFSP Campus Guarulhos. A programação incluiu cerimônia de abertura, visitas técnicas, seminários de pesquisa e atividades culturais.</p>
+              <p class="ri-links">
+                <a class="ri-button" href="documentos/missao-brasil-colombia-2025.html">Conheça a missão</a>
+                <a class="ri-button" href="https://www.flickr.com/photos/204466937@N07/albums/" target="_blank" rel="noopener">Fotos e vídeos no Flickr</a>
+              </p>
+            </li>
+            <li>
+              <strong>Julho de 2025</strong>
+              <p><strong>Missão oficial em Barranquilla, Colômbia</strong> — Representantes da SMRI-SP participaram do Fórum de Desenvolvimento Local da OCDE.</p>
+            </li>
+            <li>
+              <strong>2025</strong>
+              <p><strong>Mobilidade Internacional para Chile</strong> — Estudantes de cursos técnicos integrados ao ensino médio foram selecionados ao programa de mobilidade para o Chile (via ARINTER Edital N°32/2025 e edital local Edital N°25/2025). Entre os estudantes selecionados tivemos três estudantes do campus Guarulhos. <strong>Pelo PEC-G</strong> recebemos o aluno Francisco Adão Segunda (Angola) - Análise e Desenvolvimento de Sistemas.</p>
+            </li>
+          </ul>
+        </div>
+
+        <div class="ri-timeline-item">
+          <span class="data">2024</span>
+          <ul class="ri-atividades">
+            <li>
+              <strong>2024</strong>
+              <p><strong>Mobilidade internacional para Portugal</strong> — Onze estudantes de cursos técnicos integrados ao ensino médio foram selecionados pelo Edital 52/2024 para participar de um programa de mobilidade em instituições parceiras na cidade do Porto. Entre os estudantes selecionados tivemos uma estudante do campus Guarulhos.</p>
+              <p><strong>Aproximação entre pesquisadores do IFSP e da Institución Universitaria Pascual Bravo</strong> — Foram levantados interesses de pesquisa, formados grupos temáticos e realizadas reuniões virtuais.</p>
+              <p class="ri-links">
+                <a class="ri-button" href="documentos/historico-internacionalizacao-2021-2024.html">Histórico de 2021 a 2024</a>
+              </p>
+            </li>
+            <li>
+              <strong>Ação registrada em 2024</strong>
+              <p><strong>Programa PEC-G</strong> — O campus Guarulhos aderiu ao Programa PEC-G (Programa de Estudantes-Convênio de Graduação). Recebemos o estudante Sicer Manuel Maquengo Vaz Bandeira, de São Tomé e Príncipe, no curso de Engenharia de Controle e Automação. Iniciamos com o PEC-G em 2023.</p>
+              <p class="ri-links">
+                <a class="ri-button" href="documentos/historico-internacionalizacao-2021-2024.html">Consulte o registro histórico</a>
+              </p>
+            </li>
+            <li>
+              <strong>Ações registradas em 2023 e 2024</strong>
+              <p><strong>Idiomas e capacitação</strong> — A página institucional de 2024 registrou oportunidades de capacitação de servidores no Canadá, por meio do ILSC Education Group, e o acesso de estudantes e servidores à plataforma Altíssia, divulgado pelos Editais 339/2023 e 340/2023.</p>
+              <p class="ri-links">
+                <a class="ri-button" href="documentos/historico-internacionalizacao-2021-2024.html">Consulte o registro histórico</a>
+              </p>
+            </li>
+          </ul>
+        </div>
+
+        <div class="ri-timeline-item">
+          <span class="data">2023</span>
+          <ul class="ri-atividades">
+            <li>
+              <strong>2023</strong>
+              <p><strong>Seminário Internacional de Pesquisa</strong> — Pesquisadores do IFSP Campus Guarulhos e da Institución Universitaria Pascual Bravo apresentaram trabalhos durante a Semana Nacional de Tecnologia, promovendo o diálogo e a aproximação entre as instituições.</p>
+              <p class="ri-links">
+                <a class="ri-button" href="documentos/historico-internacionalizacao-2021-2024.html">Saiba mais sobre as ações de 2021 a 2024</a>
+              </p>
+            </li>
+            <li>
+              <strong>2021 a 2023</strong>
+              <p><strong>Mobilidade acadêmica para o Instituto Politécnico de Bragança</strong> — Três estudantes de Engenharia de Controle e Automação foram selecionados em editais de mobilidade e tiveram a oportunidade de estudar em Portugal por um ou dois semestres.</p>
+              <p class="ri-links">
+                <a class="ri-button" href="documentos/historico-internacionalizacao-2021-2024.html">Saiba mais</a>
+              </p>
+            </li>
+          </ul>
+        </div>
+
+        <div class="ri-timeline-item">
+          <span class="data">2022</span>
+          <ul class="ri-atividades">
+            <li>
+              <strong>2022</strong>
+              <p><strong>Institución Universitaria Pascual Bravo</strong> — País: Colômbia.</p>
+              <p><strong>Objetivo:</strong> Conhecer a infraestrutura técnico-científica do IFSP – Campus Guarulhos, especialmente os laboratórios especializados, como o Laboratório 4.0, o Laboratório Maker e o Laboratório de Energias Renováveis, explorando suas possibilidades de utilização em atividades formativas e projetos colaborativos; delinear metas e estratégias para ações conjuntas, identificando oportunidades de cooperação em ensino, pesquisa e inovação.</p>
+              <p><strong>Resultados:</strong> A iniciativa gerou resultados concretos e houve avanço nas negociações.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Parcerias Internacionais -->
+    <section class="ri-card-full" id="parcerias" aria-labelledby="titulo-parcerias">
+      <h2 id="titulo-parcerias">Parcerias Internacionais</h2>
+      <p>O IFSP mantém acordos e parcerias com instituições de ensino e pesquisa no exterior.</p>
+      <div class="ri-parcerias ri-parcerias--topo">
+        <span class="ri-parceria-item">
+          <img class="ri-bandeira" src="img/bandeiras/co.png" width="20" height="14" alt="Bandeira da Colômbia">
+          Pascual Bravo (Medellín, Colômbia)
+        </span>
+        <span class="ri-parceria-item">
+          <img class="ri-bandeira" src="img/bandeiras/pt.png" width="20" height="14" alt="Bandeira de Portugal">
+          Politécnico de Bragança (Portugal)
+        </span>
+        <span class="ri-parceria-item">
+          <img class="ri-bandeira" src="img/bandeiras/ca.png" width="20" height="14" alt="Bandeira do Canadá">
+          ILSC Education Group (Canadá)
+        </span>
+        <span class="ri-parceria-item">
+          <img class="ri-bandeira" src="img/bandeiras/fr.png" width="20" height="14" alt="Bandeira da França">
+          Altíssia — Plataforma de Idiomas
+        </span>
+        <span class="ri-parceria-item">
+          <svg class="ri-svg" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10" /><path d="M2 12h20" /><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+          </svg>
+          OCDE — Fórum de Desenvolvimento Local
+        </span>
+      </div>
+      <p class="ri-parcerias-nota">
+        <strong>Memorando de Entendimento</strong> com Pascual Bravo, viabilizado pelo Prof. Dr. Wilson Carlos da Silva Junior.
+      </p>
+      <p class="ri-links">
+        <a class="ri-button" href="documentos/parcerias.html">Conheça as parcerias</a>
+        <a class="ri-button" href="https://www.ifsp.edu.br/index.php/component/content/article/167-arinter/arinter-destaques/3085-acordos-e-parcerias" target="_blank" rel="noopener noreferrer">Lista oficial de acordos do IFSP</a>
+        <a class="ri-button" href="https://www.ifsp.edu.br/index.php/internacional" target="_blank" rel="noopener noreferrer">Internacionalização no IFSP</a>
+      </p>
+    </section>
+
+    <!-- Eventos e Oportunidades -->
+    <section class="ri-card-full ri-card-full--eventos" id="eventos" aria-labelledby="titulo-eventos">
+      <h2 id="titulo-eventos">Eventos e Oportunidades</h2>
+
+      <div class="ri-evento">
+        <div class="ri-evento-linha">
+          <div class="ri-evento-texto">
+            <p class="ri-evento-titulo">
+              <svg class="ri-svg" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" /><path d="M13.73 21a2 2 0 0 1-3.46 0" />
+              </svg>
+              <a href="https://www.ifsp.edu.br/component/content/article/17-ultimas-noticias/6099-ifsp-integra-oferta-nacional-com-6-125-vagas-gratuitas-em-cursos-de-idiomas" target="_blank" rel="noopener">
+                Oferta Nacional de Cursos de Idiomas
+              </a>
+            </p>
+            <p class="ri-evento-descricao">IFSP integra Oferta Nacional de Cursos de Idiomas.</p>
+            <a class="ri-evento-botao" href="https://drive.google.com/file/d/1WhpUZAdhH61R5JAXYF_B9_cL8Od7yGc1/view?usp=drive_link" target="_blank" rel="noopener">
+              Baixar Cartaz — Cursos de Idiomas
+            </a>
+          </div>
+          <div class="ri-evento-miniatura">
+            <a href="https://drive.google.com/file/d/1WhpUZAdhH61R5JAXYF_B9_cL8Od7yGc1/view?usp=drive_link" target="_blank" rel="noopener">
+              <img src="img/Cursos.jpeg" alt="Cartaz da Oferta Nacional de Cursos de Idiomas" width="160" height="160" loading="lazy">
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="ri-evento">
+        <div class="ri-evento-linha">
+          <div class="ri-evento-texto">
+            <p class="ri-evento-titulo">
+              <svg class="ri-svg" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" /><path d="M13.73 21a2 2 0 0 1-3.46 0" />
+              </svg>
+              <a href="https://www.ifsp.edu.br/index.php/component/content/article/17-ultimas-noticias/6015-ifsp-lanca-nacionalmente-exame-de-proficiencia-em-lingua-inglesa-voltado-a-rede-federal" target="_blank" rel="noopener">
+                Exame EPLI - English Proficiency Level International
+              </a>
+            </p>
+            <p class="ri-evento-descricao">Certificação internacional de proficiência em inglês para estudantes e servidores do IFSP.</p>
+            <a class="ri-evento-botao" href="https://drive.google.com/file/d/1IjScGgo2TP-dS2J7cF5r6kVjSVU460-5/view?usp=sharing" target="_blank" rel="noopener">
+              Baixar Cartaz — Exame EPLI
+            </a>
+          </div>
+          <div class="ri-evento-miniatura">
+            <a href="https://drive.google.com/file/d/1IjScGgo2TP-dS2J7cF5r6kVjSVU460-5/view?usp=sharing" target="_blank" rel="noopener">
+              <img src="img/EPLI.png" alt="Cartaz do Exame EPLI" width="160" height="226" loading="lazy">
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="ri-evento">
+        <div class="ri-evento-linha">
+          <div class="ri-evento-texto">
+            <p class="ri-evento-titulo">
+              <svg class="ri-svg" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" /><path d="M13.73 21a2 2 0 0 1-3.46 0" />
+              </svg>
+              <a href="https://www.ifsp.edu.br/index.php/component/content/article/17-ultimas-noticias/6074-ifsp-abre-64-vagas-para-mobilidade-internacional-em-portugal-mexico-espanha-e-chile" target="_blank" rel="noopener">
+                Mobilidade Estudantil International 2027-1
+              </a>
+            </p>
+            <p class="ri-evento-descricao">IFSP abre 64 vagas para mobilidade internacional em Portugal, México, Espanha e Chile</p>
+            <a class="ri-evento-botao" href="https://www.ifsp.edu.br/images/2026/08-agosto/Edital_mobilidade_out_superior_-_autocusteio_-_2027-1.pdf" target="_blank" rel="noopener">
+              Edital 27/2026
+            </a>
+          </div>
+          <div class="ri-evento-miniatura"></div>
+        </div>
+      </div>
+
+      <div class="ri-evento">
+        <div class="ri-evento-linha">
+          <div class="ri-evento-texto">
+            <p class="ri-evento-titulo">
+              <svg class="ri-svg" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" /><path d="M13.73 21a2 2 0 0 1-3.46 0" />
+              </svg>
+              <a href="https://aprendamais.mec.gov.br/" target="_blank" rel="noopener">
+                Aprenda +
+              </a>
+            </p>
+            <p class="ri-evento-descricao">A Plataforma Aprenda Mais é uma iniciativa do Ministério da Educação (MEC) que oferece cursos on-line, abertos e gratuitos em diversas áreas do conhecimento, incluindo inglês, espanhol e português como língua adicional.</p>
+            <a class="ri-evento-botao" href="https://aprendamais.mec.gov.br/" target="_blank" rel="noopener">
+              Acessar plataforma Aprenda +
+            </a>
+          </div>
+          <div class="ri-evento-miniatura"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editais e Documentos Institucionais -->
+    <section class="ri-card-full" id="documentos" aria-labelledby="titulo-documentos">
+      <h2 id="titulo-documentos">Documentos Institucionais</h2>
+      <div class="ri-docs">
+        <div class="ri-doc-item">
+          <svg class="ri-svg" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" /><polyline points="14 2 14 8 20 8" />
+          </svg>
+          <a href="https://www.ifsp.edu.br/images/2026/08-agosto/Edital_mobilidade_out_superior_-_autocusteio_-_2027-1.pdf" target="_blank" rel="noopener">Edital 27/2026</a>
+        </div>
+        <div class="ri-doc-item">
+          <svg class="ri-svg" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" /><polyline points="14 2 14 8 20 8" />
+          </svg>
+          <a href="https://www.ifsp.edu.br/index.php/ultimas-noticias/6140-ifsp-atualiza-politicas-de-internacionalizacao-e-linguistica-e-regulamenta-celins" target="_blank" rel="noopener">Política de Internacionalização (Port. 6.049)</a>
+        </div>
+        <div class="ri-doc-item">
+          <svg class="ri-svg" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" /><polyline points="14 2 14 8 20 8" />
+          </svg>
+          <a href="https://www.ifsp.edu.br/images/2026/09-setembro/SET_PORT_6050_Institui_Politica_Linguistica_de_Ensino_Pesquisa_e_Extenso.pdf" target="_blank" rel="noopener">Política Linguística (Port. 6.050)</a>
+        </div>
+        <div class="ri-doc-item">
+          <svg class="ri-svg" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" /><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+          </svg>
+          <a href="https://www.ifsp.edu.br/images/2026/09-setembro/SET_PORT_6051_Aprova_Atualizao_do_Regulamento_do_Centro_de_Lnguas_CeLin.pdf" target="_blank" rel="noopener">Regulamento do CeLin (Port. 6.051)</a>
+        </div>
+        <div class="ri-doc-item">
+          <svg class="ri-svg" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10" /><path d="M2 12h20" /><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+          </svg>
+          <a href="documentos/estrangeiros.html">Guia de Permanência PEC-G (Protótipo)</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section class="ri-card-full" id="depoimentos" aria-labelledby="titulo-depoimentos">
+      <h2 id="titulo-depoimentos">Depoimentos</h2>
+
+      <div class="ri-depoimento">
+        <p>&quot;A trajetória pelo PEC-G é cheia de surpresas, burocracia e dificuldades que a gente nem imagina — desde encontrar moradia e aprender o transporte até evitar gastos desnecessários com documentos. Não tem vergonha de ficar perdido ou de pedir ajuda a quem já passou por isso.&quot;</p>
+        <p class="autor">
+          — Vanesio Nicandro Té - Engenharia de Computação (PEC-G / Guiné-Bissau)
+        </p>
+        <p class="ri-links">
+          <a class="ri-button" href="documentos/estrangeiros.html#relatos">Ler relato completo de permanência</a>
+        </p>
+      </div>
+
+      <div class="ri-depoimento">
+        <p>&quot;A Institución Universitaria Pascual Bravo, tem uma grande sinergia com o IFSP, temos realizado valiosa troca de experiências de pesquisa e educacionais, que unem estudantes e docentes.&quot;</p>
+        <p class="autor">
+          <img src="img/wilson0.png" alt="Prof. Dr. Wilson Carlos da Silva Junior" class="foto-autor" width="45" height="45" loading="lazy">
+          — Prof. Dr. Wilson Carlos da Silva Junior
+        </p>
+      </div>
+
+      <div class="ri-depoimento">
+        <p>&quot;A sala de aula se torna um espaço multicultural, desenvolvendo a consciência global de cada um.&quot;</p>
+        <p class="autor">
+          <img src="img/bete0.png" alt="Profa. Ms. Elizabete Rubliauskas Giachetti" class="foto-autor" width="45" height="45" loading="lazy">
+          — Profa. Ms. Elizabete Rubliauskas Giachetti
+        </p>
+      </div>
+
+      <div class="ri-depoimento">
+        <p>&quot;A troca de experiências e conhecimentos entre instituições de diversos paises sempre foi um pilar para o desenvolvimento da pesquisa.&quot;</p>
+        <p class="autor">
+          <img src="img/denis0.png" alt="Prof. Dr. Dennis Lozano Toufen" class="foto-autor" width="45" height="45" loading="lazy">
+          — Prof. Dr. Dennis Lozano Toufen
+        </p>
+      </div>
+
+      <div class="ri-depoimento">
+        <p>&quot;Receber os alunos, alunas, professores e professoras da Universidade Pascual Bravo foi uma experiência bastante proveitosa, pois foi possível abrir o horizonte das nossas pesquisas. Os nossos alunos ficaram maravilhados com o intercâmbio de saberes com a visita recebida!&quot;</p>
+        <p class="autor">
+          <img src="img/shibu0.png" alt="Prof. Dr. Marcelo Kenji Shibuya" class="foto-autor" width="45" height="45" loading="lazy">
+          — Prof. Dr. Marcelo Kenji Shibuya
+        </p>
+      </div>
+
+      <div class="ri-depoimento">
+        <p>&quot;A ação em conjunto com a Pascual Bravo teve um impacto significativo na vida acadêmica de todos os participantes.&quot;</p>
+        <p class="autor">
+          <img src="img/duda.png" alt="Maria Eduarda Alves Selvatti" class="foto-autor" width="45" height="45" loading="lazy">
+          — Maria Eduarda Alves Selvatti - Engenharia da Computação
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ri-container ri-container--footer">
+    <div class="ri-footer">
+      <p>Coordenadoria de Ações Internacionais — IFSP Campus Guarulhos</p>
+      <p><a class="ri-footer-email" href="mailto:acoesinternacionais@ifsp.edu.br">acoesinternacionais@ifsp.edu.br</a> &nbsp;|&nbsp; (13) 99718-8798</p>
+      <p class="ri-footer-copy">© 2026 — IFSP Campus Guarulhos</p>
+    </div>
+  </footer>
+</body>
+</html>
